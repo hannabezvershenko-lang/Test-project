@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T19:33:25+00:00",
+  "title": "Design System: SiFood",
+  "extensions": {
+    "colorMeta": {
+      "sea": {
+        "role": "primary",
+        "displayName": "Ultramarine Bay",
+        "canonical": "#1d36a8",
+        "tonalRamp": [
+          "oklch(15% 0.129 267)",
+          "oklch(26% 0.154 267)",
+          "oklch(38% 0.179 267)",
+          "oklch(49% 0.163 267)",
+          "oklch(61% 0.138 267)",
+          "oklch(72% 0.113 267)",
+          "oklch(84% 0.087 267)",
+          "oklch(95% 0.062 267)"
+        ]
+      },
+      "sea-deep": {
+        "role": "primary",
+        "displayName": "Deep Bay",
+        "canonical": "#15287f",
+        "tonalRamp": [
+          "oklch(15% 0.116 267)",
+          "oklch(26% 0.136 267)",
+          "oklch(38% 0.139 267)",
+          "oklch(49% 0.119 267)",
+          "oklch(61% 0.098 267)",
+          "oklch(72% 0.078 267)",
+          "oklch(84% 0.058 267)",
+          "oklch(95% 0.038 267)"
+        ]
+      },
+      "sun": {
+        "role": "secondary",
+        "displayName": "Saffron Sun",
+        "canonical": "#f6a91c",
+        "tonalRamp": [
+          "oklch(15% 0.037 75)",
+          "oklch(26% 0.060 75)",
+          "oklch(38% 0.082 75)",
+          "oklch(49% 0.104 75)",
+          "oklch(61% 0.126 75)",
+          "oklch(72% 0.148 75)",
+          "oklch(84% 0.152 75)",
+          "oklch(95% 0.130 75)"
+        ]
+      },
+      "sun-hi": {
+        "role": "secondary",
+        "displayName": "Sun Highlight",
+        "canonical": "#ffd04d",
+        "tonalRamp": [
+          "oklch(15% 0.023 89)",
+          "oklch(26% 0.041 89)",
+          "oklch(38% 0.061 89)",
+          "oklch(49% 0.082 89)",
+          "oklch(61% 0.103 89)",
+          "oklch(72% 0.124 89)",
+          "oklch(84% 0.145 89)",
+          "oklch(95% 0.139 89)"
+        ]
+      },
+      "coral": {
+        "role": "tertiary",
+        "displayName": "Harbour Coral",
+        "canonical": "#e8664f",
+        "tonalRamp": [
+          "oklch(15% 0.063 32)",
+          "oklch(26% 0.086 32)",
+          "oklch(38% 0.109 32)",
+          "oklch(49% 0.132 32)",
+          "oklch(61% 0.154 32)",
+          "oklch(72% 0.155 32)",
+          "oklch(84% 0.133 32)",
+          "oklch(95% 0.110 32)"
+        ]
+      },
+      "blush": {
+        "role": "tertiary",
+        "displayName": "Oyster Blush",
+        "canonical": "#f4a593",
+        "tonalRamp": [
+          "oklch(15% 0.022 33)",
+          "oklch(26% 0.036 33)",
+          "oklch(38% 0.049 33)",
+          "oklch(49% 0.062 33)",
+          "oklch(61% 0.076 33)",
+          "oklch(72% 0.089 33)",
+          "oklch(84% 0.093 33)",
+          "oklch(95% 0.080 33)"
+        ]
+      },
+      "plum": {
+        "role": "tertiary",
+        "displayName": "Coast Plum",
+        "canonical": "#4a2346",
+        "tonalRamp": [
+          "oklch(15% 0.062 331)",
+          "oklch(26% 0.073 331)",
+          "oklch(38% 0.073 331)",
+          "oklch(49% 0.063 331)",
+          "oklch(61% 0.052 331)",
+          "oklch(72% 0.041 331)",
+          "oklch(84% 0.030 331)",
+          "oklch(95% 0.020 331)"
+        ]
+      },
+      "sky-1": {
+        "role": "tertiary",
+        "displayName": "Sunset Band 1",
+        "canonical": "#d44c4a",
+        "tonalRamp": [
+          "oklch(15% 0.079 25)",
+          "oklch(26% 0.102 25)",
+          "oklch(38% 0.126 25)",
+          "oklch(49% 0.149 25)",
+          "oklch(61% 0.171 25)",
+          "oklch(72% 0.147 25)",
+          "oklch(84% 0.124 25)",
+          "oklch(95% 0.100 25)"
+        ]
+      },
+      "sky-2": {
+        "role": "tertiary",
+        "displayName": "Sunset Band 2",
+        "canonical": "#e8664f",
+        "tonalRamp": [
+          "oklch(15% 0.063 32)",
+          "oklch(26% 0.086 32)",
+          "oklch(38% 0.109 32)",
+          "oklch(49% 0.132 32)",
+          "oklch(61% 0.154 32)",
+          "oklch(72% 0.155 32)",
+          "oklch(84% 0.133 32)",
+          "oklch(95% 0.110 32)"
+        ]
+      },
+      "sky-3": {
+        "role": "tertiary",
+        "displayName": "Sunset Band 3",
+        "canonical": "#f0843f",
+        "tonalRamp": [
+          "oklch(15% 0.049 50)",
+          "oklch(26% 0.070 50)",
+          "oklch(38% 0.092 50)",
+          "oklch(49% 0.113 50)",
+          "oklch(61% 0.134 50)",
+          "oklch(72% 0.155 50)",
+          "oklch(84% 0.134 50)",
+          "oklch(95% 0.113 50)"
+        ]
+      },
+      "sky-4": {
+        "role": "tertiary",
+        "displayName": "Sunset Band 4",
+        "canonical": "#f59b32",
+        "tonalRamp": [
+          "oklch(15% 0.041 65)",
+          "oklch(26% 0.062 65)",
+          "oklch(38% 0.083 65)",
+          "oklch(49% 0.104 65)",
+          "oklch(61% 0.126 65)",
+          "oklch(72% 0.147 65)",
+          "oklch(84% 0.142 65)",
+          "oklch(95% 0.120 65)"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#15163a",
+        "tonalRamp": [
+          "oklch(15% 0.062 278)",
+          "oklch(26% 0.065 278)",
+          "oklch(38% 0.055 278)",
+          "oklch(49% 0.046 278)",
+          "oklch(61% 0.037 278)",
+          "oklch(72% 0.027 278)",
+          "oklch(84% 0.018 278)",
+          "oklch(95% 0.010 278)"
+        ]
+      },
+      "night-floor": {
+        "role": "neutral",
+        "displayName": "Night Floor",
+        "canonical": "#0e0f2a",
+        "tonalRamp": [
+          "oklch(15% 0.051 278)",
+          "oklch(26% 0.049 278)",
+          "oklch(38% 0.041 278)",
+          "oklch(49% 0.034 278)",
+          "oklch(61% 0.027 278)",
+          "oklch(72% 0.019 278)",
+          "oklch(84% 0.012 278)",
+          "oklch(95% 0.008 278)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Sun-Bleached Paper",
+        "canonical": "#f7f1e6",
+        "tonalRamp": [
+          "oklch(15% 0.002 83)",
+          "oklch(26% 0.003 83)",
+          "oklch(38% 0.005 83)",
+          "oklch(49% 0.007 83)",
+          "oklch(61% 0.009 83)",
+          "oklch(72% 0.011 83)",
+          "oklch(84% 0.014 83)",
+          "oklch(95% 0.016 83)"
+        ]
+      },
+      "paper-pressed": {
+        "role": "neutral",
+        "displayName": "Pressed Paper",
+        "canonical": "#efe5d4",
+        "tonalRamp": [
+          "oklch(15% 0.004 81)",
+          "oklch(26% 0.005 81)",
+          "oklch(38% 0.009 81)",
+          "oklch(49% 0.012 81)",
+          "oklch(61% 0.016 81)",
+          "oklch(72% 0.019 81)",
+          "oklch(84% 0.022 81)",
+          "oklch(95% 0.024 81)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "#45405c",
+        "tonalRamp": [
+          "oklch(15% 0.034 292)",
+          "oklch(26% 0.040 292)",
+          "oklch(38% 0.047 292)",
+          "oklch(49% 0.041 292)",
+          "oklch(61% 0.035 292)",
+          "oklch(72% 0.028 292)",
+          "oklch(84% 0.022 292)",
+          "oklch(95% 0.015 292)"
+        ]
+      },
+      "sea-text": {
+        "role": "neutral",
+        "displayName": "Sea Mist",
+        "canonical": "#dfe3f7",
+        "tonalRamp": [
+          "oklch(15% 0.004 277)",
+          "oklch(26% 0.006 277)",
+          "oklch(38% 0.010 277)",
+          "oklch(49% 0.013 277)",
+          "oklch(61% 0.017 277)",
+          "oklch(72% 0.021 277)",
+          "oklch(84% 0.025 277)",
+          "oklch(95% 0.026 277)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Poster title and night title; Unbounded 800, tight tracking."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles and the ritual line; balanced wrap."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Oyster names, slip title, ritual steps, menu column heads, night labels."
+      },
+      "numeral": {
+        "displayName": "Price Numeral",
+        "purpose": "Oyster prices on sea; tabular figures in sun-highlight."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text in Jost, measures 30-42ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase field labels, origins and the wordmark place line."
+      }
+    },
+    "shadows": [
+      {
+        "name": "misregistration",
+        "value": "text-shadow: .045em -.03em 0 rgb(232 102 79 / .55)",
+        "purpose": "Coral second print pass under the menu headline and night title; a print offset, not elevation."
+      },
+      {
+        "name": "inset-key-line",
+        "value": "box-shadow: inset 0 0 0 2px #15163a",
+        "purpose": "2px night ink border on the booking button."
+      }
+    ],
+    "texture": [
+      {
+        "name": "paper-grain",
+        "value": "fixed SVG feTurbulence fractal noise (baseFrequency .9, 2 octaves), 220px tile, opacity .42, mix-blend-mode multiply, pointer-events none, z-index 50",
+        "purpose": "Paper stock over every ink."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "House easing for every transition."
+      },
+      {
+        "name": "ink-swap",
+        "value": "background-color .3s",
+        "purpose": "Button and action ink changes."
+      },
+      {
+        "name": "arrow-nudge",
+        "value": "translate .4s, 4px",
+        "purpose": "Trailing arrow slides right on hover."
+      },
+      {
+        "name": "underline-draw",
+        "value": "background-size .5s",
+        "purpose": "Nav link underline draws from the left."
+      },
+      {
+        "name": "oyster-tilt",
+        "value": "rotate .7s, -6deg",
+        "purpose": "Oyster illustration tilts on row hover."
+      },
+      {
+        "name": "sunset-progress",
+        "value": "--p 0..1 = scrollY / (poster height * 0.45)",
+        "purpose": "Sinks the sun, mixes sky bands toward night inks, darkens coast, fades glints. Pinned to 0 under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1180px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Coral booking action with a night key line; swaps to saffron on hover.",
+      "html": "<button class=\"ds-btn-primary\">Забронировать <svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></button>",
+      "css": ":host{--sea:#1d36a8;--sea-deep:#15287f;--sun:#f6a91c;--sun-hi:#ffd04d;--coral:#e8664f;--blush:#f4a593;--night:#15163a;--plum:#4a2346;--paper:#f7f1e6;--display:'Unbounded','Jost',system-ui,sans-serif;--text:'Jost',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-ico{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;transition:translate .4s var(--ease);} .ds-btn-primary{display:inline-flex;align-items:center;gap:12px;height:48px;padding:0 24px;border:0;border-radius:0;background:var(--coral);color:var(--night);font:700 .98rem/1 var(--display);letter-spacing:-.01em;box-shadow:inset 0 0 0 2px var(--night);cursor:pointer;transition:background-color .3s var(--ease);} .ds-btn-primary:hover{background:var(--sun);} .ds-btn-primary:hover .ds-ico{translate:4px 0;} .ds-btn-primary:active{translate:0 1px;} .ds-btn-primary:focus-visible{outline:3px solid var(--sun-hi);outline-offset:3px;}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Night ink block on paper; hovers to sea.",
+      "html": "<a class=\"ds-btn-ink\" href=\"#\">Написать в WhatsApp</a>",
+      "css": ":host{--sea:#1d36a8;--sea-deep:#15287f;--sun:#f6a91c;--sun-hi:#ffd04d;--coral:#e8664f;--blush:#f4a593;--night:#15163a;--plum:#4a2346;--paper:#f7f1e6;--display:'Unbounded','Jost',system-ui,sans-serif;--text:'Jost',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-btn-ink{display:inline-flex;align-items:center;height:48px;padding:0 22px;background:var(--night);color:var(--paper);font:700 .95rem/1 var(--display);text-decoration:none;transition:background-color .3s var(--ease);} .ds-btn-ink:hover{background:var(--sea);} .ds-btn-ink:focus-visible{outline:3px solid var(--sun-hi);outline-offset:3px;}"
+    },
+    {
+      "name": "Outline Action on Night",
+      "kind": "button",
+      "refersTo": "button-outline-night",
+      "description": "Paper-ruled action on the night ground; fills paper on hover.",
+      "html": "<div class=\"ds-night\"><a class=\"ds-act\" href=\"#\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>Маршрут</a></div>",
+      "css": ":host{--sea:#1d36a8;--sea-deep:#15287f;--sun:#f6a91c;--sun-hi:#ffd04d;--coral:#e8664f;--blush:#f4a593;--night:#15163a;--plum:#4a2346;--paper:#f7f1e6;--display:'Unbounded','Jost',system-ui,sans-serif;--text:'Jost',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-ico{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;transition:translate .4s var(--ease);} .ds-night{background:var(--night);padding:24px;} .ds-act{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 18px;border:2px solid rgb(247 241 230 / .55);color:var(--paper);font:600 1rem var(--text);text-decoration:none;transition:background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);} .ds-act:hover{background:var(--paper);color:var(--night);border-color:var(--paper);} .ds-act:focus-visible{outline:3px solid var(--sun-hi);outline-offset:3px;}"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Square 2px night-ruled field on paper with an uppercase label.",
+      "html": "<div class=\"ds-paper\"><label class=\"ds-field\"><span class=\"ds-label\">Телефон</span><input class=\"ds-input\" placeholder=\"+357 99 123 456\"></label></div>",
+      "css": ":host{--sea:#1d36a8;--sea-deep:#15287f;--sun:#f6a91c;--sun-hi:#ffd04d;--coral:#e8664f;--blush:#f4a593;--night:#15163a;--plum:#4a2346;--paper:#f7f1e6;--display:'Unbounded','Jost',system-ui,sans-serif;--text:'Jost',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-paper{background:var(--paper);padding:20px;} .ds-field{display:grid;gap:6px;} .ds-label{font:600 .72rem/1 var(--text);letter-spacing:.14em;text-transform:uppercase;color:#45405c;} .ds-input{appearance:none;height:48px;padding:0 14px;border:2px solid var(--night);border-radius:0;background:transparent;color:var(--night);font:500 1.02rem/1 var(--text);font-variant-numeric:tabular-nums;caret-color:var(--coral);} .ds-input::placeholder{color:#6e6880;} .ds-input:hover{background-color:#efe5d4;} .ds-input:focus-visible{outline:3px solid var(--sea);outline-offset:0;}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Wordmark with knocked-out letter, place line, underline-draw links.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-mark\" href=\"#\"><span class=\"ds-mark__name\">S<span>i</span>Food</span><span class=\"ds-mark__place\">Лимассол · Кипр</span></a><div class=\"ds-links\"><a href=\"#\">Устрицы</a><a href=\"#\">Меню</a><a href=\"#\">Часы и адрес</a></div></nav>",
+      "css": ":host{--sea:#1d36a8;--sea-deep:#15287f;--sun:#f6a91c;--sun-hi:#ffd04d;--coral:#e8664f;--blush:#f4a593;--night:#15163a;--plum:#4a2346;--paper:#f7f1e6;--display:'Unbounded','Jost',system-ui,sans-serif;--text:'Jost',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 24px;background:#e8664f;color:var(--night);} .ds-mark{display:flex;align-items:baseline;gap:14px;color:inherit;text-decoration:none;} .ds-mark__name{font:800 1.5rem/1 var(--display);letter-spacing:-.04em;} .ds-mark__name span{color:var(--paper);} .ds-mark__place{font:600 .78rem/1 var(--text);letter-spacing:.2em;text-transform:uppercase;} .ds-links{display:flex;gap:28px;font:500 1rem var(--text);} .ds-links a{color:inherit;text-decoration:none;padding:6px 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .5s var(--ease);} .ds-links a:hover{background-size:100% 2px;} .ds-links a:focus-visible{outline:3px solid var(--sun-hi);outline-offset:3px;}"
+    },
+    {
+      "name": "Placeholder Tag",
+      "kind": "chip",
+      "refersTo": "placeholder-tag",
+      "description": "Coral pill that marks unconfirmed placeholder content; remove when real data arrives.",
+      "html": "<p class=\"ds-note\"><span class=\"ds-tag\">Макет</span> Позиции и цены: пример.</p>",
+      "css": ":host{--sea:#1d36a8;--sea-deep:#15287f;--sun:#f6a91c;--sun-hi:#ffd04d;--coral:#e8664f;--blush:#f4a593;--night:#15163a;--plum:#4a2346;--paper:#f7f1e6;--display:'Unbounded','Jost',system-ui,sans-serif;--text:'Jost',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-note{background:var(--paper);color:var(--night);padding:16px;font:400 .9rem var(--text);display:flex;gap:.6em;align-items:center;} .ds-tag{display:inline-block;font:600 .72rem/1 var(--text);letter-spacing:.08em;text-transform:uppercase;padding:.38em .6em .32em;border-radius:99px;background:var(--coral);color:var(--night);}"
+    },
+    {
+      "name": "Oyster Row",
+      "kind": "custom",
+      "description": "Ruled list row on sea: name, blush origin, note, sun-highlight tabular price.",
+      "html": "<div class=\"ds-sea\"><div class=\"ds-row\"><div><h3 class=\"ds-row__name\">Gillardeau</h3><p class=\"ds-row__origin\">Франция, Ла-Рошель</p><p class=\"ds-row__taste\">Мясистая, сладковатая, с долгим послевкусием.</p></div><div class=\"ds-row__price\"><span class=\"ds-num\">7</span><span>€ / шт.</span></div></div></div>",
+      "css": ":host{--sea:#1d36a8;--sea-deep:#15287f;--sun:#f6a91c;--sun-hi:#ffd04d;--coral:#e8664f;--blush:#f4a593;--night:#15163a;--plum:#4a2346;--paper:#f7f1e6;--display:'Unbounded','Jost',system-ui,sans-serif;--text:'Jost',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-sea{background:var(--sea);color:var(--paper);padding:8px 24px;font:400 1.0625rem/1.55 var(--text);} .ds-row{display:grid;grid-template-columns:1fr auto;gap:8px 28px;padding:28px 0;border-top:2px solid rgb(247 241 230 / .28);border-bottom:2px solid rgb(247 241 230 / .28);} .ds-row__name{margin:0;font:700 1.5rem/1.1 var(--display);letter-spacing:-.03em;} .ds-row__origin{margin:6px 0 0;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blush);} .ds-row__taste{margin:12px 0 0;max-width:42ch;color:#dfe3f7;} .ds-row__price{display:grid;justify-items:end;font-variant-numeric:tabular-nums;font-size:.9rem;} .ds-num{font:800 2.2rem/1 var(--display);letter-spacing:-.04em;color:var(--sun-hi);}"
+    },
+    {
+      "name": "Printed Slip",
+      "kind": "card",
+      "refersTo": "printed-slip",
+      "description": "Paper strip with a perforated top edge, printed into an ink field.",
+      "html": "<div class=\"ds-plum\"><div class=\"ds-slip\"><h2 class=\"ds-slip__title\">Стол на вечер</h2><p class=\"ds-slip__note\">Заявка уйдёт нам в WhatsApp</p></div></div>",
+      "css": ":host{--sea:#1d36a8;--sea-deep:#15287f;--sun:#f6a91c;--sun-hi:#ffd04d;--coral:#e8664f;--blush:#f4a593;--night:#15163a;--plum:#4a2346;--paper:#f7f1e6;--display:'Unbounded','Jost',system-ui,sans-serif;--text:'Jost',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-plum{background:var(--plum);padding:32px 20px;} .ds-slip{background:var(--paper);color:var(--night);padding:22px 24px 20px;-webkit-mask:radial-gradient(circle 5px at 9px 0,#0000 98%,#000) -9px 0/18px 100% repeat-x;mask:radial-gradient(circle 5px at 9px 0,#0000 98%,#000) -9px 0/18px 100% repeat-x;} .ds-slip__title{margin:0;font:700 1.3rem/1.05 var(--display);letter-spacing:-.03em;} .ds-slip__note{margin:6px 0 0;font:400 .9rem var(--text);color:#45405c;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Working Travel Poster",
+    "overview": "SiFood is drawn as a 1960s Cyprus tourism poster that does a job: flat silkscreen planes of spot ink, overprinted with multiply, under a fixed paper grain. Every section is one solid ink field (sea, sun, plum, night), and the page reads top to bottom as an evening: a banded coral sunset over an ultramarine bay, then saffron, then plum, then night with a moon and stars. Paper appears only where something is printed on the poster: the booking slip, the menu card, the skip link.\n\nDensity is poster-like: few elements, huge wide-geometric lettering, generous section padding, and information set as ruled lists rather than cards. Illustration is code-drawn vector (oysters, sun, lemon, ice, mignonette, glass) built from the same inks with a deliberate offset layer for misregistration. There are no photographs, no gradients as surfaces, no glass, no rounded cards.\n\nThe one signature motion is the sunset: as the poster scrolls away, a single progress value (`--p`, 0 to 1) sinks the sun into the bay, mixes the four sky bands toward night inks, darkens the coast and fades the sea glints. Reduced motion pins it at 0.",
+    "keyCharacteristics": [
+      "Four spot inks plus paper, each section a single flat ink field.",
+      "Overprint: multiply-blended offset layers and a coral misregistration shadow on key headlines.",
+      "Paper grain (SVG fractal noise, multiply, 0.42 opacity) fixed over the whole page.",
+      "Square corners everywhere except the placeholder pill and circular celestial bodies.",
+      "Perforated top edges on printed paper pieces (slip, menu card).",
+      "Unbounded at heavy weights for everything that shouts; Jost for everything read."
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Per Field Rule",
+        "body": "A section is one flat spot ink edge to edge. Depth and variety come from what is printed on it, never from a gradient or a second background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper Is Printed Matter Rule",
+        "body": "Paper is a surface only for things printed onto the poster (a slip, a menu card). It is not a page background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Overprint Rule",
+        "body": "When two inks meet, they multiply. Offset layers (sun ghost, coral shell misregistration, mignonette) use `mix-blend-mode: multiply`; sea glints use `screen`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Shout And Read Rule",
+        "body": "Unbounded is only for names, titles, prices and buttons. Anything longer than a line is Jost.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Price Rule",
+        "body": "Every price, time and count is set with tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Lift Rule",
+        "body": "Nothing floats. A surface earns separation by being a different ink or a printed paper piece.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** give each section exactly one flat spot ink as its ground.",
+      "**Do** draw illustration as flat vector planes from the palette, with an offset multiply layer for misregistration.",
+      "**Do** keep corners square on every control and printed piece; reserve curves for the sun, moon, oysters and the placeholder pill.",
+      "**Do** set prices, times and counts in tabular numerals.",
+      "**Do** route new scroll-driven atmosphere through the single `--p` progress value and pin it at 0 under reduced motion.",
+      "**Do** keep the paper grain overlay above all content and non-interactive."
+    ],
+    "donts": [
+      "**Don't** use photographs, gradient surfaces, glass or blur.",
+      "**Don't** add box shadows or lifted cards; separate with ink, rules and paper.",
+      "**Don't** use paper as a page background; it is only for printed pieces.",
+      "**Don't** set paragraphs in Unbounded.",
+      "**Don't** use the placeholder tag as a decorative label or section kicker."
+    ]
+  }
+}

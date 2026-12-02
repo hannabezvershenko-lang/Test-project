@@ -333,7 +333,7 @@ ul, ol { padding: 0; list-style: none; }
   color: var(--paper);
   padding: clamp(96px, 13vw, 180px) var(--gutter) clamp(80px, 10vw, 140px);
 }
-.night__sky { position: absolute; inset: 0; z-index: -1; }
+.night__sky { position: absolute; inset: 0 0 auto 0; height: clamp(90px, 26vw, 380px); z-index: -1; }
 .moon { position: absolute; right: 9%; top: clamp(64px, 9vw, 120px); width: clamp(72px, 9vw, 130px); fill: var(--paper); }
 .star { position: absolute; left: var(--x); top: var(--y); width: 14px; height: 14px; background: var(--sun-hi); clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%); }
 .night__title {
@@ -427,7 +427,7 @@ ul, ol { padding: 0; list-style: none; }
   .oyster-row__pic { width: 72px; height: 72px; }
   .oyster-row__price { grid-column: 2; justify-items: start; text-align: left; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin-top: 12px; }
   .oyster-row__price .cur, .oyster-row__price .six { margin-top: 0; }
-  .moon { right: 6%; top: 40px; }
+  .moon { right: 6%; top: 18px; width: 56px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
