@@ -151,7 +151,7 @@
     ticking = false;
     if (reduce.matches) { poster.style.setProperty("--p", 0); return; }
     const h = poster.offsetHeight;
-    const p = Math.min(1, Math.max(0, window.scrollY / (h * 0.85)));
+    const p = Math.min(1, Math.max(0, window.scrollY / (h * 0.45)));
     poster.style.setProperty("--p", p.toFixed(3));
   }
   window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }, { passive: true });
