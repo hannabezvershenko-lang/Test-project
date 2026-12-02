@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Tide — Seafood Restaurant, New York</title>
+<meta name="description" content="Ember & Tide — Atlantic seafood cooked over live fire. Fine dining in Manhattan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="frames/f001.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <nav class="nav nav--left" aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#chef">Chef</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a href="#top" class="logo" aria-label="Ember &amp; Tide, home">
+    <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+      <path d="M24 5c5 7 9 12 9 18a9 9 0 0 1-18 0c0-6 4-11 9-18z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      <path d="M8 33c4-3 8-3 12 0s8 3 12 0 8-3 12 0M8 39c4-3 8-3 12 0s8 3 12 0 8-3 12 0" fill="none" stroke="currentColor" stroke-width="1.4"/>
+    </svg>
+    <span class="logo__text">Ember &amp; Tide</span>
+  </a>
+  <div class="header__right">
+    <a href="tel:+12125550123" class="header__phone">+1 (212) 555-0123</a>
+    <a href="#reserve" class="btn btn--ghost btn--sm">Reserve</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Scroll-driven video hero -->
+  <section class="film" id="film" aria-label="Our story in motion">
+    <div class="film__sticky">
+      <canvas class="film__canvas" id="film-canvas" aria-hidden="true"></canvas>
+      <div class="film__shade"></div>
+
+      <div class="hero" id="hero">
+        <p class="eyebrow">Atlantic seafood · Live fire · Manhattan</p>
+        <h1 class="hero__title">Where the Ocean<br>Meets the Flame</h1>
+        <p class="hero__text">Day-boat scallops, wild oysters and line-caught fish, cooked over oak embers forty floors above the city lights.</p>
+        <div class="hero__cta">
+          <a href="#reserve" class="btn btn--gold">Reserve a Table</a>
+          <a href="#menu" class="link-arrow">View the menu</a>
+        </div>
+      </div>
+
+      <div class="chapters" aria-hidden="true">
+        <div class="chapter" data-from="0.14" data-to="0.30">
+          <span class="chapter__num">01</span>
+          <h2>Every ingredient<br>has a story</h2>
+          <p>Diver scallops from Maine, sour cherry, sea salt from Montauk.</p>
+        </div>
+        <div class="chapter chapter--right" data-from="0.34" data-to="0.52">
+          <span class="chapter__num">02</span>
+          <h2>Kissed by<br>oak embers</h2>
+          <p>Our open hearth burns day and night. No gas, only fire and patience.</p>
+        </div>
+        <div class="chapter" data-from="0.56" data-to="0.70">
+          <span class="chapter__num">03</span>
+          <h2>Finished by hand</h2>
+          <p>Each plate is composed at the pass by Chef and served the moment it is ready.</p>
+        </div>
+        <div class="chapter chapter--right" data-from="0.74" data-to="0.86">
+          <span class="chapter__num">04</span>
+          <h2>An evening<br>above Manhattan</h2>
+          <p>Sixty seats, candlelight and the skyline in every window.</p>
+        </div>
+      </div>
+
+      <div class="finale" id="finale">
+        <p class="eyebrow">Your table is waiting</p>
+        <h2 class="finale__title">Tonight, at Ember &amp; Tide</h2>
+        <a href="#reserve" class="btn btn--gold">Reserve a Table</a>
+      </div>
+
+      <div class="scroll-hint" id="scroll-hint"><span></span>Scroll</div>
+      <div class="film__progress"><span id="progress"></span></div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="section intro" id="chef">
+    <div class="intro__media reveal">
+      <img src="frames/f105.webp" alt="Chef plating seared scallops with tweezers" loading="lazy" width="1280" height="722">
+    </div>
+    <div class="intro__copy reveal">
+      <p class="eyebrow">Our Philosophy</p>
+      <h2 class="section__title">Fire, salt<br>and the morning catch</h2>
+      <p>Chef Daniel Reyes spent twelve years between the fishing docks of Galicia and the kitchens of Paris before opening Ember &amp; Tide. His cooking is simple in idea and obsessive in detail: the best seafood of the day, a live oak fire and nothing that hides the taste of the sea.</p>
+      <p>The menu changes with the boats. What arrives at dawn is on your plate by nightfall.</p>
+      <div class="stats">
+        <div><b>6</b><span>day-boat partners</span></div>
+        <div><b>0</b><span>frozen products</span></div>
+        <div><b>40</b><span>floors above Hudson</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="section menu" id="menu">
+    <header class="section__head reveal">
+      <p class="eyebrow">Signature Menu</p>
+      <h2 class="section__title">From the Hearth</h2>
+      <span class="divider"></span>
+    </header>
+
+    <div class="menu__grid">
+      <div class="menu__col reveal">
+        <h3 class="menu__cat">Raw Bar</h3>
+        <ul class="menu__list">
+          <li><div><b>Montauk Oysters</b><span>mignonette, smoked lemon</span></div><i>$28 / 6</i></li>
+          <li><div><b>Hamachi Crudo</b><span>blood orange, chili, olive oil</span></div><i>$26</i></li>
+          <li><div><b>Bluefin Tartare</b><span>cured yolk, shallot, caviar</span></div><i>$34</i></li>
+        </ul>
+      </div>
+      <div class="menu__col reveal">
+        <h3 class="menu__cat">From the Fire</h3>
+        <ul class="menu__list">
+          <li class="is-signature"><div><b>Seared Diver Scallops</b><span>sour cherry &amp; port, herb oil, sea salt</span></div><i>$42</i></li>
+          <li><div><b>Ember-Roasted Lobster</b><span>brown butter, tarragon, charred corn</span></div><i>$78</i></li>
+          <li><div><b>Whole Branzino</b><span>fennel, salsa verde, grilled lemon</span></div><i>$56</i></li>
+        </ul>
+      </div>
+      <div class="menu__col reveal">
+        <h3 class="menu__cat">Tasting</h3>
+        <ul class="menu__list">
+          <li><div><b>Tide Menu</b><span>seven courses, chef's selection</span></div><i>$165</i></li>
+          <li><div><b>Wine Pairing</b><span>by our sommelier</span></div><i>$95</i></li>
+          <li><div><b>Caviar Supplement</b><span>Ossetra, 30 g, blini</span></div><i>$120</i></li>
+        </ul>
+      </div>
+    </div>
+    <div class="center reveal"><a href="#reserve" class="btn btn--ghost">Full menu &amp; wine list</a></div>
+  </section>
+
+  <!-- Reservation -->
+  <section class="section reserve" id="reserve">
+    <div class="reserve__bg" aria-hidden="true"><img src="frames/f190.webp" alt="" loading="lazy"></div>
+    <div class="reserve__card reveal">
+      <p class="eyebrow">Reservations</p>
+      <h2 class="section__title">Book Your Table</h2>
+      <form class="form" id="reserve-form">
+        <label>Date<input type="date" name="date" required></label>
+        <label>Time
+          <select name="time" required>
+            <option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option selected>7:00 PM</option>
+            <option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option><option>9:30 PM</option>
+          </select>
+        </label>
+        <label>Guests
+          <select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select>
+        </label>
+        <label class="form__wide">Name<input type="text" name="name" autocomplete="name" required></label>
+        <label class="form__wide">Email<input type="email" name="email" autocomplete="email" required></label>
+        <button type="submit" class="btn btn--gold form__wide">Confirm Reservation</button>
+        <p class="form__note form__wide" id="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="visit">
+  <div class="footer__brand">
+    <span class="logo__text">Ember &amp; Tide</span>
+    <p>Atlantic seafood cooked over live fire.</p>
+  </div>
+  <div>
+    <h4>Visit</h4>
+    <p>200 West Street, 40th floor<br>New York, NY 10013</p>
+  </div>
+  <div>
+    <h4>Hours</h4>
+    <p>Tue – Thu · 5:30 – 11 PM<br>Fri – Sat · 5:30 PM – 12 AM<br>Sun · 5 – 10 PM</p>
+  </div>
+  <div>
+    <h4>Contact</h4>
+    <p><a href="tel:+12125550123">+1 (212) 555-0123</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
