@@ -543,3 +543,22 @@ h1, h2, h3, h4, p, figure { margin: 0; }
   .hero__title .line > span { transform: none; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ───────────── Kling-generated photos (showroom style) ───────────── */
+.scene__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
+.scene:hover .scene__img { transform: scale(1.05); }
+.scene figcaption { z-index: 1; }
+.model-card__media img { position: relative; width: 100%; height: 100%; object-fit: cover; transition: transform .7s var(--ease); }
+.model-card:hover .model-card__media img { transform: scale(1.06); }
+.model-card__media::before { z-index: 1; mix-blend-mode: screen; pointer-events: none; }
+.config__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .7s var(--ease), transform .8s var(--ease); }
+.config__img.is-active { opacity: 1; }
+.config__visual:hover .config__img { transform: scale(1.04); }
+.config__glow { z-index: 1; mix-blend-mode: screen; opacity: .35; pointer-events: none; }
+.config__floor { z-index: 1; }
+.cta__bg {
+  background:
+    radial-gradient(circle at var(--px, 80%) var(--py, 50%), rgba(255, 138, 42, .3), transparent 50%),
+    linear-gradient(90deg, rgba(6, 5, 7, .88) 0%, rgba(6, 5, 7, .55) 55%, rgba(6, 5, 7, .2)),
+    url("assets/img/cta_bg.webp") center / cover;
+}

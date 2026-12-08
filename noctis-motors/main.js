@@ -418,6 +418,7 @@
     configVisual.style.setProperty('--paint', p.paint);
     configVisual.style.setProperty('--paint-accent', p.accent);
     colorName.textContent = sw.dataset.name;
+    $$('.config__img').forEach((img) => img.classList.toggle('is-active', img.dataset.color === sw.dataset.color));
     colorPrice = +sw.dataset.price;
     recalc();
   }));
