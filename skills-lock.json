@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "kling-cli": {
+      "commit": "fe97f65922c7ada9218d9a061095fd419aae8922",
+      "computedHash": "d24df5d8a143e5082939008da784f2f82a3b7a8531eec969ca14c69a809c75fe",
+      "skillPath": "SKILL.md",
+      "source": "klingai-tech/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
