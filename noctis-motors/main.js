@@ -118,13 +118,49 @@
   const hintText = $('.hint-text', stage);
   if (!canHover) hintText.textContent = 'Нажмите на автомобиль';
 
-  const setOpen = (open) => stage.classList.toggle('is-open', open);
+  // Car = 61 video frames (Kling image-to-video) drawn on a canvas.
+  // Open: play frames forward (doors up, headlights flash); close: play them back.
+  const FRAMES = 61, FPS = 30;
+  const ctx = carShape.getContext('2d');
+  const frames = Array.from({ length: FRAMES }, (_, i) => {
+    const img = new Image();
+    img.decoding = 'async';
+    img.src = `assets/car/f${String(i + 1).padStart(2, '0')}.webp`;
+    return img;
+  });
+  let cur = 0, target = 0, raf = 0, last = 0;
+  const draw = (i) => {
+    const img = frames[i];
+    if (img.complete && img.naturalWidth) ctx.drawImage(img, 0, 0, carShape.width, carShape.height);
+  };
+  frames[0].addEventListener('load', () => draw(cur));
+  const tick = (t) => {
+    if (!last) last = t;
+    const steps = Math.floor((t - last) / (1000 / FPS));
+    if (steps > 0) {
+      last += steps * (1000 / FPS);
+      cur = target > cur ? Math.min(target, cur + steps) : Math.max(target, cur - steps);
+      draw(cur);
+    }
+    raf = cur === target ? 0 : requestAnimationFrame(tick);
+  };
+  const playTo = (i) => {
+    target = i;
+    if (reduceMotion) { cur = i; draw(cur); return; }
+    if (!raf && cur !== target) { last = 0; raf = requestAnimationFrame(tick); }
+  };
+
+  const setOpen = (open) => {
+    if (stage.classList.contains('is-open') === open) return;
+    stage.classList.toggle('is-open', open);
+    playTo(open ? FRAMES - 1 : 0);
+  };
   // Open only when the pointer is over the car itself, not the empty stage around it
   const overCar = (e) => {
     const r = carShape.getBoundingClientRect();
-    const x = (e.clientX - r.left) / r.width;   // 0..1 across viewBox width
-    const y = (e.clientY - r.top) / r.height;   // 0..1 across viewBox height (660)
-    return x > 0.09 && x < 0.91 && y > 0.14 && y < 0.72;
+    const x = (e.clientX - r.left) / r.width;
+    const y = (e.clientY - r.top) / r.height;
+    return x > 0.2 && x < 0.8 && y > 0.18 && y < 0.8;
   };
 
   if (canHover) {
@@ -145,7 +181,7 @@
   }
   stage.setAttribute('tabindex', '0');
   stage.setAttribute('role', 'button');
-  stage.setAttribute('aria-label', 'Noctis GT Obsidian: открыть двери и включить фары');
+  stage.setAttribute('aria-label', 'Noctis GT Papaya: открыть двери и включить фары');
   stage.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setOpen(!stage.classList.contains('is-open')); }
   });
@@ -382,7 +418,6 @@
     configVisual.style.setProperty('--paint', p.paint);
     configVisual.style.setProperty('--paint-accent', p.accent);
     colorName.textContent = sw.dataset.name;
-    $('.car-caption__name em').textContent = sw.dataset.name.split(' ')[0];
     colorPrice = +sw.dataset.price;
     recalc();
   }));
