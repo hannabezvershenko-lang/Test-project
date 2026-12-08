@@ -160,7 +160,7 @@
     const r = carShape.getBoundingClientRect();
     const x = (e.clientX - r.left) / r.width;
     const y = (e.clientY - r.top) / r.height;
-    return x > 0.2 && x < 0.8 && y > 0.18 && y < 0.8;
+    return x > 0.17 && x < 0.83 && y > 0.3 && y < 0.85;
   };
 
   if (canHover) {
@@ -181,7 +181,7 @@
   }
   stage.setAttribute('tabindex', '0');
   stage.setAttribute('role', 'button');
-  stage.setAttribute('aria-label', 'Noctis GT Papaya: открыть двери и включить фары');
+  stage.setAttribute('aria-label', 'McLaren 750S: включить фары и открыть двери');
   stage.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setOpen(!stage.classList.contains('is-open')); }
   });

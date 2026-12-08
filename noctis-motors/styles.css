@@ -13,8 +13,8 @@
   --ink-dim: rgba(244, 239, 232, .66);
   --ink-mute: rgba(244, 239, 232, .4);
   --line: rgba(255, 255, 255, .12);
-  --ember: #ff8a2a;
-  --ember-soft: #ffb35c;
+  --ember: #ff7a00;
+  --ember-soft: #ffa24a;
   --ease: cubic-bezier(.2, .7, .1, 1);
   --pad: clamp(16px, 4vw, 72px);
   /* hero car paint (changed by the configurator) */
@@ -160,9 +160,28 @@ h1, h2, h3, h4, p, figure { margin: 0; }
 .hero__floor { position: absolute; left: 0; right: 0; bottom: 0; height: 38%; perspective: 520px; overflow: hidden; }
 .hero__floor::before {
   content: ""; position: absolute; inset: 0;
-  background: linear-gradient(to bottom, transparent, rgba(255, 140, 50, .12) 12%, rgba(10, 7, 6, .4) 40%, var(--bg) 100%);
+  background:
+    radial-gradient(ellipse 40% 60% at 50% 15%, rgba(255, 122, 0, .2), transparent 70%),
+    linear-gradient(to bottom, transparent, rgba(255, 122, 0, .1) 18%, rgba(20, 10, 4, .5) 45%, var(--bg) 100%);
 }
-.hero__grid {
+.hero__floor::after { /* polished concrete sheen */
+  content: ""; position: absolute; inset: 0;
+  background: repeating-linear-gradient(90deg, transparent 0 140px, rgba(255, 160, 80, .035) 140px 142px);
+  mask-image: linear-gradient(to bottom, #000, transparent 70%);
+  -webkit-mask-image: linear-gradient(to bottom, #000, transparent 70%);
+}
+/* showroom cove light: warm LED strips like the reference wall */
+.hero__cove {
+  position: absolute; left: 50%; top: 34%; width: min(1100px, 78vw); height: 18%;
+  transform: translateX(-50%);
+  border-top: 2px solid rgba(255, 170, 90, .7);
+  background: linear-gradient(to bottom, rgba(255, 122, 0, .2), transparent);
+  box-shadow: 0 -8px 36px -8px rgba(255, 140, 40, .5);
+  mask-image: linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent);
+}
+.hero__grid { display: none; }
+.hero__grid--old {
   position: absolute; left: -50%; right: -50%; top: 0; height: 200%;
   transform: rotateX(72deg); transform-origin: 50% 0;
   background-image:
@@ -221,12 +240,12 @@ h1, h2, h3, h4, p, figure { margin: 0; }
 
 /* video-frame car: soft edges so the frame melts into the page */
 .car {
-  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
-  mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 52%, #000 66%, transparent 100%);
+  mask-image: radial-gradient(ellipse 50% 50% at 50% 52%, #000 66%, transparent 100%);
 }
 
 /* hint + caption */
-.car-caption { position: absolute; left: 0; right: 0; bottom: 20%; display: flex; flex-direction: column; align-items: center; gap: 10px; pointer-events: none; z-index: 3; }
+.car-caption { position: absolute; left: 0; right: 0; bottom: 4%; display: flex; flex-direction: column; align-items: center; gap: 10px; pointer-events: none; z-index: 3; }
 .car-caption__name { font-size: 13px; letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); }
 .car-caption__name em { font-style: normal; color: var(--ember-soft); }
 .car-caption__hint { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; color: var(--ink-mute); transition: opacity .4s; }
@@ -269,11 +288,12 @@ h1, h2, h3, h4, p, figure { margin: 0; }
   .car-stage {
     position: absolute; z-index: 2; margin: 0;
     left: 57%; bottom: 74px;
-    width: min(62vw, 1000px, calc((max(100vh, 760px) - 230px) * 1.33));
+    width: min(62vw, 1000px, calc((max(100vh, 760px) - 200px) * 1.29));
     transform: translateX(-50%);
   }
   .partners { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding-bottom: 26px; }
   .hero__backlight { left: 57%; top: 64%; }
+  .hero__cove { left: 57%; }
   .hero__beam { left: 57%; }
 }
 

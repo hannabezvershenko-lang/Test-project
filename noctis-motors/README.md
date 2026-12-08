@@ -18,4 +18,4 @@ python3 -m http.server 8000
 | `index.html` | разметка |
 | `styles.css` | стили (шрифт Display встроен как base64) |
 | `main.js` | интерактив: автомобиль (кадры на canvas), конфигуратор, модалка, меню |
-| `assets/car/f01–f61.webp` | кадры видео открытия дверей (Kling 2.5, image-to-video) |
+| `assets/car/f01–f61.webp` | кадры видео McLaren 750S: фары и открытие дверей (Kling 3.0, видео между первым и последним кадром) |
